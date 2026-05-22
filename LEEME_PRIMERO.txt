@@ -1,0 +1,55 @@
+============================================
+  CineVerse - LO QUE YA ESTA INSTALADO
+============================================
+
+[OK] Node.js v24
+[OK] Firebase CLI v15
+[OK] GitHub CLI (gh)
+[OK] Proyecto Firebase: lumi-play (credenciales en codigo)
+[OK] Build web listo en build/web
+[OK] Repositorio git inicializado
+
+============================================
+  TU TURNO - 2 MINUTOS (obligatorio)
+============================================
+
+Los deploys requieren TU cuenta Google/GitHub.
+El agente no puede iniciar sesion por ti.
+
+PASO 1 - Doble clic en:
+
+   iniciar_sesiones.cmd
+
+   a) Firebase: inicia sesion con la cuenta de LumiPlay
+   b) GitHub: elige GitHub.com, HTTPS, Login con navegador
+
+PASO 2 - Doble clic en:
+
+   desplegar_todo.cmd
+
+   Sube la app a: https://lumi-play.web.app
+
+PASO 3 - GitHub:
+
+   Repo: https://github.com/javieralexanderlevay-oss/LumiPlay
+   Doble clic en: subir_github.cmd
+
+============================================
+  COMANDOS MANUALES (si prefieres CMD)
+============================================
+
+firebase login
+gh auth login
+cd c:\Users\pc\Desktop\CineVerse
+desplegar_todo.cmd
+
+============================================
+  DESPUES DEL DEPLOY - PROBAR
+============================================
+
+1. Abre https://lumi-play.web.app
+2. Registrate con tu email
+3. Debe decir "Conectado a Firebase"
+
+Cuando termines PASO 1 y 2, escribe en el chat: "listo deploy"
+y el agente verificara todo.

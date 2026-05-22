@@ -56,9 +56,16 @@ lib/
 └── shared/widgets/    # UI reutilizable
 ```
 
+## Repositorio GitHub
+
+https://github.com/javieralexanderlevay-oss/LumiPlay
+
+```bash
+subir_github.cmd
+```
+
 ## Despliegue web
 
 ```bash
-flutter build web
-firebase deploy --only hosting
+desplegar_todo.cmd
 ```
