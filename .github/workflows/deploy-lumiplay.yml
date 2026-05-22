@@ -1,0 +1,30 @@
+# Deploy CineVerse a Firebase Hosting (LumiPlay)
+# Configura en GitHub: Settings → Secrets → FIREBASE_SERVICE_ACCOUNT
+# (JSON de cuenta de servicio desde Firebase Console → Project settings → Service accounts)
+
+name: Deploy to LumiPlay
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - run: flutter pub get
+      - run: flutter build web --release
+
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: lumi-play
+          channelId: live

@@ -1,0 +1,29 @@
+GITHUB - Pasos en CMD (despues de instalar GitHub CLI)
+
+1) Doble clic en: iniciar_sesiones.cmd
+   - Completa login Firebase en el navegador
+   - Completa login GitHub (elige HTTPS + Login con navegador)
+
+2) Crear repo en GitHub.com (si no existe):
+   - Nombre sugerido: CineVerse o LumiPlay
+   - Publico o privado
+
+3) En CMD dentro de la carpeta del proyecto:
+
+   cd c:\Users\pc\Desktop\CineVerse
+   git init
+   git add .
+   git commit -m "CineVerse 2.0 - LumiPlay Firebase"
+   git branch -M main
+   git remote add origin https://github.com/TU_USUARIO/TU_REPO.git
+   git push -u origin main
+
+   (Reemplaza TU_USUARIO y TU_REPO)
+
+4) Deploy automatico (opcional):
+   - Firebase Console - Cuentas de servicio - Generar clave JSON
+   - GitHub repo - Settings - Secrets - FIREBASE_SERVICE_ACCOUNT
+   - Cada push a main despliega solo (workflow ya incluido)
+
+5) Deploy manual Firebase:
+   desplegar_todo.cmd
